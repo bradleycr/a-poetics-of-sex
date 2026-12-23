@@ -13,6 +13,10 @@ If the volume itself is ever retitled, update those book surfaces together. If o
 
 ## 2026-12-23
 
+### Fixed
+
+- A turning page is no longer clipped by the resting-leaf crop or the spread. The sheet stays whole while it turns, including the corners that lift past the book. Later editions copied from this file inherit the same turn.
+
 ### Added
 
 - Description, author, Open Graph, and Twitter card meta tags in the edition `<head>`, so shared links show the project name, volume title, and author.

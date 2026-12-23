@@ -137,8 +137,7 @@ body{margin:0;background:var(--room);color:#e9e2d6;
 /* ---------- the volume ---------- */
 #book{position:relative;perspective:3600px;perspective-origin:50% 45%;transform-style:preserve-3d;
   transform-style:preserve-3d;will-change:transform}
-#book .spread{position:relative;display:flex;transform-style:preserve-3d;
-  clip-path:inset(0)}
+#book .spread{position:relative;display:flex;transform-style:preserve-3d}
 .board{position:absolute;inset:-7px;z-index:0;border-radius:2px;background:#2b2420;
   box-shadow:0 22px 44px rgba(0,0,0,.55),0 6px 12px rgba(0,0,0,.35),
    inset 0 0 0 1px rgba(255,220,190,.10);
@@ -180,6 +179,9 @@ body:not(.shut) .book-shadow{opacity:.45}
 #book.opened .block-edge{opacity:1;transition:opacity .35s .15s}
 
 /* ---------- a turning leaf ---------- */
+/* The sheet carries the leaf class, which clips a resting page.
+   A turn has to stay whole, including the corners that lift past the book. */
+#leaf.leaf{overflow:visible;aspect-ratio:auto}
 #leaf{position:absolute;top:0;left:50%;width:50%;height:100%;
   transform-origin:left center;z-index:3;transform-style:preserve-3d;
   transition:transform .62s cubic-bezier(.44,.02,.28,1);will-change:transform}
