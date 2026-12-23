@@ -128,6 +128,6 @@ The cover is separate: `#cover-src` is hidden in the document and copied into th
 
 ## Reuse
 
-The reader shell, styles, and script are meant to be copied and changed for your own anthology. You do not need permission or credit for that, though a link back is welcome. Replace the poems, cover text, and PDFs with your own work; please do not republish this edition's poems as your own.
+The reader shell, styles, and script are MIT-licensed — see [LICENSE](LICENSE). They are meant to be copied and changed for your own anthology; a link back is welcome. Replace the poems, cover text, and PDFs with your own work; please do not republish this edition's poems as your own.
 
-The poems in this repository remain © Bradley Royes. EB Garamond is by Georg Duffner and the EB Garamond Project Authors, under the SIL Open Font License; the font is embedded in `index.html` and its license metadata is kept in the embedded font.
+The poems, cover, and PDFs in this repository remain © Bradley Royes, all rights reserved — see [POEMS-COPYRIGHT.md](POEMS-COPYRIGHT.md). EB Garamond is by Georg Duffner and the EB Garamond Project Authors, under the SIL Open Font License; the font is embedded in `index.html` and its license metadata is kept in the embedded font.
