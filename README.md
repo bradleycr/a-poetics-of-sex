@@ -6,6 +6,8 @@ Volume one is *a poetics of sex* by Bradley Royes.
 
 **Read it:** https://bradleycr.github.io/a-poetics-of-sex/
 
+**Why some of it still says "a poetics of sex":** Rogues Gallery is the project name; *A Poetics of Sex* is the volume's title, so the cover, spine, PDFs, and repo slug keep the volume title. See [CHANGELOG.md](CHANGELOG.md) for the naming note and edition history.
+
 This repository is both the live edition and the template for the next one. Everything you need to make another web edition is in the single `index.html`: the type, the paper, the cover, the turning pages, and the poems. Replace those things. Publish the folder.
 
 ## Start another edition
