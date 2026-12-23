@@ -11,6 +11,13 @@ The volume's own surfaces keep the volume's title: the cover, spine, half-title,
 
 If the volume itself is ever retitled, update those book surfaces together. If only the project or series name changes, leave the volume title and the `a-poetics-of-sex` URL alone.
 
+## 2026-12-23
+
+### Added
+
+- Description, author, Open Graph, and Twitter card meta tags in the edition `<head>`, so shared links show the project name, volume title, and author.
+- `scripts/check.py`, a standard-library structural check for leaf alternation, Contents agreement, folios, and self-containment. The README now points to the check and to GitHub's **Use this template** button.
+
 ## 2026-12-22
 
 ### Added
